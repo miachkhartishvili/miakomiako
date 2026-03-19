@@ -1,0 +1,12 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.post {
+  background-color: gray;
+  color: white;
+  margin-block: 20px;
+  padding: 5px;
+}
